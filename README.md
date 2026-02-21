@@ -14,7 +14,7 @@ A small tool to execute an ETL (Extract, Transform, Load) process on scrapped da
 1. **Clone or download** this repository to your preferred location.
 2. **Set up dependencies and virtual environment** with:
    ```
-   uv install
+   uv sync
    ```
 3. **Copy** the contents of `.env.example` to a new file named `.env`.
     - Edit the variables in `.env` as needed for your case.

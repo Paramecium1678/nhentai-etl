@@ -1,8 +1,7 @@
 [project]
 name = "nhentai-etl"
 version = "0.1.0"
-description = "ETL (Extract, Transform, Load) pipeline designed to process metadata from the van-geaux/unofficial-nhentai-api
- dataset."
+description = "ETL (Extract, Transform, Load) pipeline designed to process metadata from the van-geaux/unofficial-nhentai-api dataset."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
