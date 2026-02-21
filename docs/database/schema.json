@@ -1,0 +1,1352 @@
+{
+  "id": "0",
+  "name": "NHentai Database",
+  "createdAt": "2026-02-21T14:07:27.747Z",
+  "updatedAt": "2026-02-21T14:09:18.004Z",
+  "databaseType": "sqlite",
+  "tables": [
+    {
+      "id": "1",
+      "name": "work_category",
+      "x": 644.0375735414758,
+      "y": 570.2251181356276,
+      "fields": [
+        {
+          "id": "2",
+          "name": "work_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "3",
+          "name": "category_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "4",
+          "name": "idx_work_category_work_id",
+          "unique": false,
+          "fieldIds": [
+            "2"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "5",
+          "name": "sqlite_autoindex_work_category_1",
+          "unique": true,
+          "fieldIds": [
+            "2",
+            "3"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "6",
+      "name": "artist",
+      "x": 948,
+      "y": 100,
+      "fields": [
+        {
+          "id": "7",
+          "name": "id",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": true,
+          "unique": true,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "8",
+          "name": "name",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "characterMaximumLength": "255",
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "9",
+          "name": "sqlite_autoindex_artist_1",
+          "unique": true,
+          "fieldIds": [
+            "7"
+          ],
+          "createdAt": 1771682890891,
+          "isPrimaryKey": true
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "10",
+      "name": "work_artist",
+      "x": 524,
+      "y": 100,
+      "fields": [
+        {
+          "id": "11",
+          "name": "work_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "12",
+          "name": "artist_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "13",
+          "name": "idx_work_artist_work_id",
+          "unique": false,
+          "fieldIds": [
+            "11"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "14",
+          "name": "sqlite_autoindex_work_artist_1",
+          "unique": true,
+          "fieldIds": [
+            "11",
+            "12"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "15",
+      "name": "work_character",
+      "x": 513.7036992684954,
+      "y": 810.3336343941618,
+      "fields": [
+        {
+          "id": "16",
+          "name": "work_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "17",
+          "name": "character_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "18",
+          "name": "idx_work_character_work_id",
+          "unique": false,
+          "fieldIds": [
+            "16"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "19",
+          "name": "sqlite_autoindex_work_character_1",
+          "unique": true,
+          "fieldIds": [
+            "16",
+            "17"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "20",
+      "name": "language",
+      "x": -726.895238737329,
+      "y": 34.85841602635284,
+      "fields": [
+        {
+          "id": "21",
+          "name": "id",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": true,
+          "unique": true,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "22",
+          "name": "name",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": true,
+          "nullable": false,
+          "characterMaximumLength": "255",
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "23",
+          "name": "sqlite_autoindex_language_2",
+          "unique": true,
+          "fieldIds": [
+            "22"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "24",
+          "name": "sqlite_autoindex_language_1",
+          "unique": true,
+          "fieldIds": [
+            "21"
+          ],
+          "createdAt": 1771682890891,
+          "isPrimaryKey": true
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "25",
+      "name": "tag",
+      "x": 1061.401153701776,
+      "y": -433.15851301465693,
+      "fields": [
+        {
+          "id": "26",
+          "name": "id",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": true,
+          "unique": true,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "27",
+          "name": "name",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": true,
+          "nullable": false,
+          "characterMaximumLength": "255",
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "28",
+          "name": "sqlite_autoindex_tag_2",
+          "unique": true,
+          "fieldIds": [
+            "27"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "29",
+          "name": "sqlite_autoindex_tag_1",
+          "unique": true,
+          "fieldIds": [
+            "26"
+          ],
+          "createdAt": 1771682890891,
+          "isPrimaryKey": true
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "30",
+      "name": "work_original_serie",
+      "x": -279.0092347159896,
+      "y": -116.37467504308354,
+      "fields": [
+        {
+          "id": "31",
+          "name": "work_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "32",
+          "name": "original_serie_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "33",
+          "name": "idx_work_original_serie_work_id",
+          "unique": false,
+          "fieldIds": [
+            "31"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "34",
+          "name": "sqlite_autoindex_work_original_serie_1",
+          "unique": true,
+          "fieldIds": [
+            "31",
+            "32"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "35",
+      "name": "alembic_version",
+      "x": -371.66578056854803,
+      "y": 798.0468301718806,
+      "fields": [
+        {
+          "id": "36",
+          "name": "version_num",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": true,
+          "unique": true,
+          "nullable": false,
+          "characterMaximumLength": "32",
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "37",
+          "name": "sqlite_autoindex_alembic_version_1",
+          "unique": true,
+          "fieldIds": [
+            "36"
+          ],
+          "createdAt": 1771682890891,
+          "isPrimaryKey": true
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "38",
+      "name": "group_table",
+      "x": 144.99076528401056,
+      "y": 810.7665940288703,
+      "fields": [
+        {
+          "id": "39",
+          "name": "id",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": true,
+          "unique": true,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "40",
+          "name": "name",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "characterMaximumLength": "255",
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "41",
+          "name": "sqlite_autoindex_group_table_1",
+          "unique": true,
+          "fieldIds": [
+            "39"
+          ],
+          "createdAt": 1771682890891,
+          "isPrimaryKey": true
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "42",
+      "name": "original_serie",
+      "x": -604.9876251489866,
+      "y": -215.04952453441157,
+      "fields": [
+        {
+          "id": "43",
+          "name": "id",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": true,
+          "unique": true,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "44",
+          "name": "name",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "characterMaximumLength": "255",
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "45",
+          "name": "sqlite_autoindex_original_serie_1",
+          "unique": true,
+          "fieldIds": [
+            "43"
+          ],
+          "createdAt": 1771682890891,
+          "isPrimaryKey": true
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "46",
+      "name": "parody",
+      "x": -272.08752659959674,
+      "y": -701.6266557258455,
+      "fields": [
+        {
+          "id": "47",
+          "name": "id",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": true,
+          "unique": true,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "48",
+          "name": "name",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "characterMaximumLength": "255",
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "49",
+          "name": "sqlite_autoindex_parody_1",
+          "unique": true,
+          "fieldIds": [
+            "47"
+          ],
+          "createdAt": 1771682890891,
+          "isPrimaryKey": true
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "50",
+      "name": "character",
+      "x": 1168.8589269780339,
+      "y": 952.681497561505,
+      "fields": [
+        {
+          "id": "51",
+          "name": "id",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": true,
+          "unique": true,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "52",
+          "name": "name",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "characterMaximumLength": "255",
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "53",
+          "name": "sqlite_autoindex_character_1",
+          "unique": true,
+          "fieldIds": [
+            "51"
+          ],
+          "createdAt": 1771682890891,
+          "isPrimaryKey": true
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "54",
+      "name": "work_language",
+      "x": -324,
+      "y": 100.00000000000006,
+      "fields": [
+        {
+          "id": "55",
+          "name": "work_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "56",
+          "name": "language_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "57",
+          "name": "idx_work_language_work_id",
+          "unique": false,
+          "fieldIds": [
+            "55"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "58",
+          "name": "sqlite_autoindex_work_language_1",
+          "unique": true,
+          "fieldIds": [
+            "55",
+            "56"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "59",
+      "name": "work_group",
+      "x": -279.00923471598946,
+      "y": 474.7665940288702,
+      "fields": [
+        {
+          "id": "60",
+          "name": "work_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "61",
+          "name": "group_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "62",
+          "name": "idx_work_group_work_id",
+          "unique": false,
+          "fieldIds": [
+            "60"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "63",
+          "name": "sqlite_autoindex_work_group_1",
+          "unique": true,
+          "fieldIds": [
+            "60",
+            "61"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "64",
+      "name": "category",
+      "x": 1246.6390511207792,
+      "y": 564.3046271661478,
+      "fields": [
+        {
+          "id": "65",
+          "name": "id",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": true,
+          "unique": true,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "66",
+          "name": "name",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": true,
+          "nullable": false,
+          "characterMaximumLength": "255",
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "67",
+          "name": "sqlite_autoindex_category_2",
+          "unique": true,
+          "fieldIds": [
+            "66"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "68",
+          "name": "sqlite_autoindex_category_1",
+          "unique": true,
+          "fieldIds": [
+            "65"
+          ],
+          "createdAt": 1771682890891,
+          "isPrimaryKey": true
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "69",
+      "name": "work",
+      "x": 100,
+      "y": 100,
+      "fields": [
+        {
+          "id": "70",
+          "name": "id",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": true,
+          "unique": true,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "71",
+          "name": "en_title",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "72",
+          "name": "jp_title",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "73",
+          "name": "clean_title",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "74",
+          "name": "nh_id",
+          "type": {
+            "id": "integer",
+            "name": "integer"
+          },
+          "primaryKey": false,
+          "unique": true,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "75",
+          "name": "is_translated",
+          "type": {
+            "id": "boolean",
+            "name": "boolean"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "76",
+          "name": "pages",
+          "type": {
+            "id": "integer",
+            "name": "integer"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "77",
+          "name": "upload_date",
+          "type": {
+            "id": "datetime",
+            "name": "datetime"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "78",
+          "name": "scrape_date",
+          "type": {
+            "id": "datetime",
+            "name": "datetime"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "79",
+          "name": "idx_work_nh_id",
+          "unique": false,
+          "fieldIds": [
+            "74"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "80",
+          "name": "sqlite_autoindex_work_2",
+          "unique": true,
+          "fieldIds": [
+            "74"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "81",
+          "name": "sqlite_autoindex_work_1",
+          "unique": true,
+          "fieldIds": [
+            "70"
+          ],
+          "createdAt": 1771682890891,
+          "isPrimaryKey": true
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "82",
+      "name": "work_parody",
+      "x": 131.79446063264544,
+      "y": -314.8212457198396,
+      "fields": [
+        {
+          "id": "83",
+          "name": "work_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "84",
+          "name": "parody_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "85",
+          "name": "idx_work_parody_work_id",
+          "unique": false,
+          "fieldIds": [
+            "83"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "86",
+          "name": "sqlite_autoindex_work_parody_1",
+          "unique": true,
+          "fieldIds": [
+            "83",
+            "84"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "87",
+      "name": "work_tag",
+      "x": 637.4011537017759,
+      "y": -433.15851301465693,
+      "fields": [
+        {
+          "id": "88",
+          "name": "work_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        },
+        {
+          "id": "89",
+          "name": "tag_id_fk",
+          "type": {
+            "id": "varchar",
+            "name": "varchar"
+          },
+          "primaryKey": false,
+          "unique": false,
+          "nullable": false,
+          "increment": false,
+          "createdAt": 1771682890891
+        }
+      ],
+      "indexes": [
+        {
+          "id": "90",
+          "name": "idx_work_tag_work_id",
+          "unique": false,
+          "fieldIds": [
+            "88"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        },
+        {
+          "id": "91",
+          "name": "sqlite_autoindex_work_tag_1",
+          "unique": true,
+          "fieldIds": [
+            "88",
+            "89"
+          ],
+          "createdAt": 1771682890891,
+          "type": "b-tree"
+        }
+      ],
+      "color": "#8eb7ff",
+      "isView": false,
+      "isMaterializedView": false,
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "92",
+      "name": "fk_work_artist_artist_id_fk_artist_id",
+      "sourceTableId": "10",
+      "targetTableId": "6",
+      "sourceFieldId": "12",
+      "targetFieldId": "7",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "93",
+      "name": "fk_work_artist_work_id_fk_work_id",
+      "sourceTableId": "10",
+      "targetTableId": "69",
+      "sourceFieldId": "11",
+      "targetFieldId": "70",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890891,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "94",
+      "name": "fk_work_category_category_id_fk_category_id",
+      "sourceTableId": "1",
+      "targetTableId": "64",
+      "sourceFieldId": "3",
+      "targetFieldId": "65",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "95",
+      "name": "fk_work_category_work_id_fk_work_id",
+      "sourceTableId": "1",
+      "targetTableId": "69",
+      "sourceFieldId": "2",
+      "targetFieldId": "70",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "96",
+      "name": "fk_work_character_character_id_fk_character_id",
+      "sourceTableId": "15",
+      "targetTableId": "50",
+      "sourceFieldId": "17",
+      "targetFieldId": "51",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "97",
+      "name": "fk_work_character_work_id_fk_work_id",
+      "sourceTableId": "15",
+      "targetTableId": "69",
+      "sourceFieldId": "16",
+      "targetFieldId": "70",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "98",
+      "name": "fk_work_group_group_id_fk_group_table_id",
+      "sourceTableId": "59",
+      "targetTableId": "38",
+      "sourceFieldId": "61",
+      "targetFieldId": "39",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "99",
+      "name": "fk_work_group_work_id_fk_work_id",
+      "sourceTableId": "59",
+      "targetTableId": "69",
+      "sourceFieldId": "60",
+      "targetFieldId": "70",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "100",
+      "name": "fk_work_language_language_id_fk_language_id",
+      "sourceTableId": "54",
+      "targetTableId": "20",
+      "sourceFieldId": "56",
+      "targetFieldId": "21",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "101",
+      "name": "fk_work_language_work_id_fk_work_id",
+      "sourceTableId": "54",
+      "targetTableId": "69",
+      "sourceFieldId": "55",
+      "targetFieldId": "70",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "102",
+      "name": "fk_work_original_serie_original_serie_id_fk_original_serie_id",
+      "sourceTableId": "30",
+      "targetTableId": "42",
+      "sourceFieldId": "32",
+      "targetFieldId": "43",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "103",
+      "name": "fk_work_original_serie_work_id_fk_work_id",
+      "sourceTableId": "30",
+      "targetTableId": "69",
+      "sourceFieldId": "31",
+      "targetFieldId": "70",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "104",
+      "name": "fk_work_parody_parody_id_fk_parody_id",
+      "sourceTableId": "82",
+      "targetTableId": "46",
+      "sourceFieldId": "84",
+      "targetFieldId": "47",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "105",
+      "name": "fk_work_parody_work_id_fk_work_id",
+      "sourceTableId": "82",
+      "targetTableId": "69",
+      "sourceFieldId": "83",
+      "targetFieldId": "70",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "106",
+      "name": "fk_work_tag_tag_id_fk_tag_id",
+      "sourceTableId": "87",
+      "targetTableId": "25",
+      "sourceFieldId": "89",
+      "targetFieldId": "26",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    },
+    {
+      "id": "107",
+      "name": "fk_work_tag_work_id_fk_work_id",
+      "sourceTableId": "87",
+      "targetTableId": "69",
+      "sourceFieldId": "88",
+      "targetFieldId": "70",
+      "sourceCardinality": "many",
+      "targetCardinality": "one",
+      "createdAt": 1771682890892,
+      "diagramId": "ggssnsdq9yh5"
+    }
+  ],
+  "dependencies": [],
+  "areas": [],
+  "customTypes": [],
+  "notes": [
+    "To see the graphical representation of this schema, please use the tool: https://dbdiagram.io"
+  ]
+}

@@ -1,0 +1,12 @@
+[project]
+name = "nhentai-etl"
+version = "0.1.0"
+description = "A tool for executing ETL with the data from https://github.com/van-geaux/unofficial-nhentai-api."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.18.4",
+    "pandas>=3.0.1",
+    "python-dotenv>=1.2.1",
+    "sqlalchemy>=2.0.46",
+]
